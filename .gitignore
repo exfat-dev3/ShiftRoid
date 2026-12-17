@@ -1,0 +1,26 @@
+# Build outputs
+build/
+*.apk
+*.idsig
+*.dex
+*.class
+
+# Signing keys (never commit)
+*.keystore
+*.jks
+keystore.properties
+
+# Audio / project / personal files
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.shd
+*.zip
+
+# OS / editor
+.DS_Store
+.idea/
+*.iml
+.vscode/
